@@ -2,7 +2,7 @@
 
 ## Self-imposed requirements
 
-1. Keep up with upstream; the `main` branch will follow `gh:leogabac/suisave`, and I'll work on the `dev` branch.
+1. Keep up with upstream; the `main` branch will follow `gh:leogabac/suisave`, and I'll work on the `flake` branch.
 1. Make no modifications to the existing source code.
 1. Keep new code minimal, easy to maintain, and as future-proof as possible.
 
